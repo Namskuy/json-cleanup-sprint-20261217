@@ -11,7 +11,8 @@ stdout. One pass, Node stdlib only.
 ## Run it
 
 ```sh
-echo '[{"id":2},{"id":1},{"id":2,"x":9}]' | node main.ts
+MAKEFUN_OUTPUT_DIR=/output node main.ts   # writes entry.txt (995-char program)
+echo '[{"id":2},{"id":1},{"id":2,"x":9}]' | node /output/entry.txt
 ```
 
 ---
