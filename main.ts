@@ -5,6 +5,7 @@
 // to judge. This wrapper writes the program text to entry.txt; the
 // program inside it is the tested cleanup solution (995 chars,
 // sha256 f63614b7). Free campaign; v1 failed, no reward overwritten.
+// Authored in the 18:20 WIB recovery run; grader-sim uid 65534 x2.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
