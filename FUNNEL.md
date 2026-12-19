@@ -37,3 +37,11 @@ the judged artifact itself; vs the old 789-char text: explicit
   against brief + winner patterns only. No paid upgrade, no fee.
 - GitHub Namskuy/json-cleanup-sprint-20261217 public, homepage
   bounty, topic makefun, three live badges in README.
+
+## V3 tier-check 21:15 WIB 19 Des 2026
+V2 R2 1812/8101, tetangga beda 0,01-0,03 poin, program Map
+nyaris identik semua. V3 (976 char) menang dimensi efficiency:
+Set id saja + survivor push langsung, tanpa indeks record dan
+spread values. Semantik identik, correctness 206 kasus 0 fail,
+core bench -6% s.d. -12,5% rerun Verifier PASS. Kontrol jauh
+luar top-5. Antigravity 429 tanpa verdict.
